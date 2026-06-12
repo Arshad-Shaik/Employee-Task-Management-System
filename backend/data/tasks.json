@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1781247690119,
+    "title": "Create Login Page",
+    "description": "Build login screen",
+    "employee": "Mike",
+    "priority": "Medium",
+    "status": "Pending",
+    "dueDate": "2026-07-10"
+  },
+  {
+    "id": 1781248932541,
+    "title": "Build Home Page",
+    "description": "UI Development",
+    "employee": "David Luke",
+    "priority": "Low",
+    "status": "Pending",
+    "dueDate": "2026-06-15"
+  },
+  {
+    "id": 1781250858382,
+    "title": "Design Dashboard UI",
+    "description": "create responsive dashboard layout using Tailwind CSS and add button in Dashboard",
+    "employee": "Eavid",
+    "priority": "High",
+    "status": "In Progress",
+    "dueDate": "2026-06-26"
+  },
+  {
+    "id": 1781250990414,
+    "title": "Implement Login Validation",
+    "description": "Add email and password validation",
+    "employee": "John ",
+    "priority": "Medium",
+    "status": "Completed",
+    "dueDate": "2026-10-22"
+  },
+  {
+    "id": 1781251068073,
+    "title": "Develop Search Feature",
+    "description": "Search tasks by title and employee name",
+    "employee": "Sophia Brown",
+    "priority": "Low",
+    "status": "Pending",
+    "dueDate": "2026-06-28"
+  },
+  {
+    "id": 1781251254659,
+    "title": "Test CRUD Operations",
+    "description": "Verify add, update and delete functionality",
+    "employee": "Michael Johnson",
+    "priority": "High",
+    "status": "Completed",
+    "dueDate": "2026-06-28"
+  }
+]
